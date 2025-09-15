@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Página Inicial</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Bem-vindo, <span id="user"></span>!</h1>
+    <p>Parabéns, você conseguiu entrar!</p>
+    <a href="/logout" class="btn">SAIR</a>
+  </div>
+  <script>
+    // Recuperar o nome do utilizador da query string
+    const params = new URLSearchParams(window.location.search);
+    document.getElementById("user").textContent = params.get("user") || "Utilizador";
+  </script>
+</body>
+</html>
